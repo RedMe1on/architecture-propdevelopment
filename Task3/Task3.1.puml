@@ -1,0 +1,13 @@
+@startuml Task3
+!include https://raw.githubusercontent.com/plantuml-stdlib/C4-PlantUML/master/C4_Context.puml
+title Context diagram
+
+Person(user, "Собственник")
+System(jku, "Группа сервисов ЖКУ")
+System_Ext(domonap, "Интеллекутуальный домофон")
+System_Ext(barrier, "Интеллекутуальный шлагбаум")
+
+Rel(user, jku, "")
+Rel(jku, domonap, "HTTPS/REST")
+Rel(jku, barrier, "HTTPS/REST")
+@enduml
